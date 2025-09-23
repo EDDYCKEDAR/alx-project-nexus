@@ -67,11 +67,6 @@ NEXTAUTH_SECRET=your_secret_key
 Run the development server
 
 npm run dev
-
-
-Open http://localhost:3000
- to view it in the browser.
-
 🧪 Testing
 
 Run unit tests:
