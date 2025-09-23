@@ -1,6 +1,6 @@
 import React from "react";
 import { assets } from "@/assets/assets";
-import Image from "next/image";
+
 
 const Footer = () => {
   return (
@@ -41,7 +41,7 @@ const Footer = () => {
             <h2 className="font-medium text-gray-900 mb-5">Get in touch</h2>
             <div className="text-sm space-y-2">
               <p>+250 787 777 848</p>
-              <p>sbrtechnologyltd@gmail.com</p>
+              <p>sbrtechnologyltd1@gmail.com</p>
               <p>Rwanda, Kigali</p>
               <p> downtown, TCB 2nd floor</p>
             </div>
